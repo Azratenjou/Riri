@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#2E1750">
+<title>Open Me Letter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scene">
+
+  <!-- LOCK SCREEN -->
+  <div class="lock" id="lock">
+    <div class="lock-card">
+
+      <div class="lock-icon" id="lockIcon">
+        <svg viewBox="0 0 64 64" class="padlock" aria-hidden="true">
+          <path class="shackle" d="M20 28V20a12 12 0 0 1 24 0v8" fill="none"/>
+          <rect class="body" x="14" y="27" width="36" height="27" rx="7"/>
+          <circle class="keyhole-dot" cx="32" cy="38" r="3.4"/>
+          <rect class="keyhole-stem" x="30.3" y="40.5" width="3.4" height="7"/>
+        </svg>
+      </div>
+
+      <p class="lock-title">Just for you riri💜</p>
+      <p class="lock-sub" id="lockSub">Enter the code</p>
+
+      <div class="dots" id="dots" aria-hidden="true">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button type="button" data-k="1">1</button>
+        <button type="button" data-k="2">2</button>
+        <button type="button" data-k="3">3</button>
+        <button type="button" data-k="4">4</button>
+        <button type="button" data-k="5">5</button>
+        <button type="button" data-k="6">6</button>
+        <button type="button" data-k="7">7</button>
+        <button type="button" data-k="8">8</button>
+        <button type="button" data-k="9">9</button>
+        <span class="key-spacer" aria-hidden="true"></span>
+        <button type="button" data-k="0">0</button>
+        <button type="button" class="key-back" data-k="back" aria-label="Delete digit">⌫</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MAIN APP -->
+  <div class="app" id="app" aria-hidden="true" inert>
+
+    <div class="header">Letter for you riri</div>
+    <div class="sub">I hope you will like this hehe</div>
+
+    <div class="stage">
+
+      <div class="pup" aria-hidden="true">
+        <svg viewBox="0 0 90 70" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="22" cy="31" rx="14" ry="20" transform="rotate(-18 22 31)" fill="#CDA06B" stroke="#2E1750" stroke-width="2"/>
+          <ellipse cx="66" cy="29" rx="13" ry="19" transform="rotate(18 66 29)" fill="#CDA06B" stroke="#2E1750" stroke-width="2"/>
+          <ellipse cx="45" cy="38" rx="26" ry="24" fill="#EFCB95" stroke="#2E1750" stroke-width="2.2"/>
+          <ellipse cx="45" cy="49" rx="14" ry="10" fill="#FBF3E4" stroke="#2E1750" stroke-width="1.6"/>
+          <ellipse cx="45" cy="45.5" rx="4.4" ry="3.4" fill="#2E1750"/>
+          <path d="M33 34 q4 -5 8 0" fill="none" stroke="#2E1750" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M49 34 q4 -5 8 0" fill="none" stroke="#2E1750" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M31 57 q14 8 28 0" fill="none" stroke="#8657B3" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="45" cy="59" r="3" fill="#E78FC0" stroke="#2E1750" stroke-width="1.2"/>
+        </svg>
+      </div>
+
+      <div class="wrapper" id="wrapper">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-expanded="false" aria-label="Envelope, tap to open the letter">
+
+          <div class="flap">
+            <span class="seal"><span class="heart"></span></span>
+          </div>
+
+          <div class="letter" id="letter">
+            <div class="letter-inner">
+              <p>Hi Ririiiii,</p>
+              <p>
+
+Uhmmm I just wanna say thank you po for being here and for listening sa mga random chika ko and sa kakulitan ko hehe. It's funny how we met lang because I was recruiting members for our IG GC, and now we're here, playing CODM and sharing random chika with each other hihi.</p>
+
+<p> I'm really happy na nakilala kita. Likeee, I didn't expect na makakakilala ako ng someone like you through a simple GC recruitment. And honestly, mas naging masaya yung paglalaro ko ng CODM ever since naging kalaro kita. It feels different and more enjoyable kapag andyan ka. Kahit simpleng laro lang, I still have fun because I get to play with you.</p>
+
+<p>I know we haven't known each other for that long pa, pero I want you to know na I appreciate you and I'm thankful na naging part ka ng buhay ko. I hope we get to know each other more, share more random chikas, have more kulitan, and make more memories together.</p>
+
+<p>Sooo ayun langgg hehe. I'm really glad na nag-recruit ako ng members that day kasi isa ka sa mga taong nakilala ko because of it. Thank you ririiiiii</p>
+            </div>
+            <div class="letter-fade"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="hint">Tap the envelope to open or close it</div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
